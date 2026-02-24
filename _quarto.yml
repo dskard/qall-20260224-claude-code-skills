@@ -1,0 +1,4 @@
+project:
+  type: default
+  render:
+    - qall_20260224_write_a_claude_skill.qmd
