@@ -197,7 +197,7 @@ EOF
 
 ---
 
-# Part 5: Skill Ideas for QA Engineers
+# Part 5: Skill Ideas
 
 ## Easy Skills (Good for Workshop Exercise)
 
